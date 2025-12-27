@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    text-align: center;
+    padding: 20px;
+}
+
+.form {
+    background: white;
+    padding: 15px;
+    width: 300px;
+    margin: auto;
+    border-radius: 5px;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    background: #1e90ff;
+    color: white;
+    border: none;
+}
+
+.id-card {
+    display: none;
+    background: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+.id-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}

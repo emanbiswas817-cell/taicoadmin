@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+
+<h2>Saved Students</h2>
+
+<ul id="list"></ul>
+
+<script>
+let students = JSON.parse(localStorage.getItem("students")) || [];
+
+students.forEach(s => {
+    let li = document.createElement("li");
+    li.innerText = s.name + " | Class: " + s.class + " | Roll: " + s.roll;
+    document.getElementById("list").appendChild(li);
+});
+</script>
+
+</body>
+</html>

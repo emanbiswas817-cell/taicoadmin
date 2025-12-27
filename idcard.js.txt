@@ -1,0 +1,22 @@
+function generateID() {
+
+    document.getElementById("cname").innerText =
+        document.getElementById("name").value;
+
+    document.getElementById("cclass").innerText =
+        document.getElementById("class").value;
+
+    document.getElementById("croll").innerText =
+        document.getElementById("roll").value;
+
+    let file = document.getElementById("photo").files[0];
+    let reader = new FileReader();
+
+    reader.onload = function () {
+        document.getElementById("preview").src = reader.result;
+    };
+
+    if (file) reader.readAsDataURL(file);
+
+    document.getElementById("card").style.display = "block";
+}

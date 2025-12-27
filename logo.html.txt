@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #1e90ff;
+            font-family: Arial;
+        }
+        .logo span {
+            color: #0b3c5d;
+        }
+    </style>
+</head>
+<body>
+
+<div class="logo">
+    TA<span>ICO</span>
+</div>
+
+<p>Student Management System</p>
+
+</body>
+</html>

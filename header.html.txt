@@ -1,0 +1,8 @@
+<div class="header">
+    <div class="logo">TA<span>ICO</span></div>
+    <div class="menu">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="idcard.html">ID Card</a>
+        <a href="certificate.html">Certificate</a>
+    </div>
+</div>

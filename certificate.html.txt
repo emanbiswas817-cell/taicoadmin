@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TAICO Certificate</title>
+    <link rel="stylesheet" href="certificate.css">
+</head>
+<body>
+
+<h2>TAICO – Certificate Generator</h2>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="class" placeholder="Class">
+    <input type="text" id="year" placeholder="Session / Year">
+    <select id="type">
+        <option>Transfer Certificate</option>
+        <option>Passout Certificate</option>
+    </select>
+
+    <button onclick="generate()">Generate Certificate</button>
+</div>
+
+<hr>
+
+<div class="certificate" id="cert">
+    <h1>TAICO SCHOOL</h1>
+    <h3 id="certType"></h3>
+
+    <p>
+        This is to certify that <b><span id="cname"></span></b>,
+        student of class <b><span id="cclass"></span></b>,
+        has successfully completed the academic session
+        <b><span id="cyear"></span></b> from this institution.
+    </p>
+
+    <p class="footer">
+        Date: <span id="date"></span><br><br>
+        ____________________<br>
+        Principal Signature
+    </p>
+</div>
+
+<button onclick="printCert()">Print / Save PDF</button>
+
+<script src="certificate.js"></script>
+</body>
+</html>

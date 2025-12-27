@@ -1,0 +1,48 @@
+body {
+    font-family: Times New Roman;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form {
+    background: white;
+    padding: 15px;
+    width: 350px;
+    margin: auto;
+    border-radius: 5px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    background: #2e86de;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.certificate {
+    display: none;
+    background: white;
+    padding: 40px;
+    margin: 20px auto;
+    width: 80%;
+    border: 2px solid black;
+}
+
+.certificate h1 {
+    text-align: center;
+}
+
+.footer {
+    margin-top: 50px;
+    text-align: right;
+}

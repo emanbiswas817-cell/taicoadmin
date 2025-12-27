@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TAICO Dashboard</title>
+    <link rel="stylesheet" href="idcard.css">
+</head>
+<div class="header">
+   ...
+</div>
+
+<body>
+
+<h2>TAICO Dashboard</h2>
+
+<a href="idcard.html">➕ Generate Student ID Card</a>
+
+</body>
+<body>
+
+<div class="header">
+    <div class="logo">TA<span>ICO</span></div>
+    <div class="menu">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="idcard.html">ID Card</a>
+        <a href="certificate.html">Certificate</a>
+    </div>
+</div>
+
+<h2>TAICO Dashboard</h2>
+
+<a href="idcard.html">Generate ID Card</a>
+
+</body>
+
+</html>

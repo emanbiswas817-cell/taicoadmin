@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TAICO Marksheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">TA<span>ICO</span></div>
+</div>
+
+<h2>Student Mark Entry</h2>
+
+<input type="text" id="name" placeholder="Student Name">
+<input type="text" id="class" placeholder="Class">
+
+<input type="number" id="bangla" placeholder="Bangla Marks">
+<input type="number" id="english" placeholder="English Marks">
+<input type="number" id="math" placeholder="Math Marks">
+<input type="number" id="science" placeholder="Science Marks">
+
+<button onclick="generate()">Generate Marksheet</button>
+
+<hr>
+
+<div id="result" style="display:none;">
+    <h3>Marksheet</h3>
+    <p>Name: <span id="rname"></span></p>
+    <p>Class: <span id="rclass"></span></p>
+    <p>Total: <span id="total"></span></p>
+    <p>Average: <span id="avg"></span></p>
+    <p>Grade: <span id="grade"></span></p>
+</div>
+
+<script src="marksheet.js"></script>
+</body>
+</html>

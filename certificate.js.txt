@@ -1,0 +1,23 @@
+function generate() {
+
+    document.getElementById("cname").innerText =
+        document.getElementById("name").value;
+
+    document.getElementById("cclass").innerText =
+        document.getElementById("class").value;
+
+    document.getElementById("cyear").innerText =
+        document.getElementById("year").value;
+
+    document.getElementById("certType").innerText =
+        document.getElementById("type").value;
+
+    document.getElementById("date").innerText =
+        new Date().toLocaleDateString();
+
+    document.getElementById("cert").style.display = "block";
+}
+
+function printCert() {
+    window.print();
+}

@@ -1,0 +1,28 @@
+function saveStudent() {
+
+    let name = document.getElementById("name").value;
+    let cls = document.getElementById("class").value;
+    let b = Number(document.getElementById("bangla").value);
+    let e = Number(document.getElementById("english").value);
+    let m = Number(document.getElementById("math").value);
+
+    let total = b + e + m;
+    let percent = (total / 300) * 100;
+
+    let grade = "F";
+    if (percent >= 80) grade = "A+";
+    else if (percent >= 70) grade = "A";
+    else if (percent >= 60) grade = "B";
+    else if (percent >= 40) grade = "C";
+
+    let table = document.getElementById("table");
+    let row = table.insertRow();
+
+    row.insertCell(0).innerText = name;
+    row.insertCell(1).innerText = cls;
+    row.insertCell(2).innerText = total;
+    row.insertCell(3).innerText = percent.toFixed(2);
+    row.insertCell(4).innerText = grade;
+
+    document.querySelectorAll("input").forEach(i => i.value = "");
+}

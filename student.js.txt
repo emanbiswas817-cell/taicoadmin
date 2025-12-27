@@ -1,0 +1,23 @@
+function saveStudent() {
+
+    let name = document.getElementById("name").value;
+    let cls = document.getElementById("class").value;
+    let roll = document.getElementById("roll").value;
+
+    let student = {
+        name: name,
+        class: cls,
+        roll: roll
+    };
+
+    let students = JSON.parse(localStorage.getItem("students")) || [];
+    students.push(student);
+
+    localStorage.setItem("students", JSON.stringify(students));
+
+    alert("Student Saved Successfully ✔");
+
+    document.getElementById("name").value = "";
+    document.getElementById("class").value = "";
+    document.getElementById("roll").value = "";
+}

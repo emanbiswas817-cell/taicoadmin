@@ -1,0 +1,41 @@
+function generate() {
+
+    let b = Number(document.getElementById("bangla").value);
+    let e = Number(document.getElementById("english").value);
+    let m = Number(document.getElementById("math").value);
+    let s = Number(document.getElementById("science").value);
+
+    let total = b + e + m + s;
+    let avg = total / 4;
+
+    let grade = "F";
+    if (avg >= 80) grade = "A+";
+    else if (avg >= 70) grade = "A";
+    else if (avg >= 60) grade = "A-";
+    else if (avg >= 50) grade = "B";
+    else if (avg >= 40) grade = "C";
+
+    document.getElementById("rname").innerText =
+        document.getElementById("name").value;
+
+    document.getElementById("rclass").innerText =
+        document.getElementById("class").value;
+
+    document.getElementById("total").innerText = total;
+    document.getElementById("avg").innerText = avg.toFixed(2);
+    document.getElementById("grade").innerText = grade;
+
+    document.getElementById("result").style.display = "block";
+}
+let marksheet = {
+    name: document.getElementById("name").value,
+    class: document.getElementById("class").value,
+    total: total,
+    average: avg,
+    grade: grade
+};
+
+let list = JSON.parse(localStorage.getItem("marksheets")) || [];
+list.push(marksheet);
+localStorage.setItem("marksheets", JSON.stringify(list));
+
